@@ -1,0 +1,659 @@
+:root {
+    --red: #C62828;
+    --black: #171717;
+    --yellow: #FFC928;
+    --white: #FFFFFF
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: var(--black);
+    line-height: 1.6
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+.top-animation {
+    background: var(--yellow);
+    color: var(--black);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 8px 0;
+    font-weight: bold
+}
+
+.top-animation span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 18s linear infinite
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0)
+    }
+
+    to {
+        transform: translateX(-100%)
+    }
+
+
+}
+
+header {
+    background: var(--black);
+    color: var(--white);
+    padding: 8px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--yellow);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    flex-wrap: wrap;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.search-box {
+    display: flex
+}
+
+.search-box input {
+    width: 130px;
+    padding: 8px;
+    border: 0;
+    border-radius: 5px 0 0 5px
+}
+
+.search-box button,
+.cart-link {
+    background: var(--yellow);
+    color: var(--black);
+    border: 0;
+    padding: 8px 12px;
+    border-radius: 0 5px 5px 0;
+    font-weight: bold;
+    cursor: pointer
+}
+
+.cart-link {
+    border-radius: 5px
+}
+
+/* =================================
+   AL HAFEEZ FOOD SLIDER
+================================= */
+
+.food-slider {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+    background: #171717;
+}
+
+.slider-track {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* SLIDES */
+
+.food-slider .slide {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #FFFFFF;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.7s ease;
+    pointer-events: none;
+}
+
+.food-slider .slide.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    z-index: 2;
+}
+
+/* SLIDE CONTENT */
+
+.slide-content {
+    position: relative;
+    z-index: 3;
+    padding-top: 35px;
+    padding-bottom: 55px;
+}
+
+.slide-label {
+    display: inline-block;
+
+    background: #C62828;
+    color: #FFFFFF;
+
+    padding: 8px 15px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    margin-bottom: 18px;
+}
+
+.slide-content h1 {
+    font-size: 53px;
+    line-height: 1.15;
+    max-width: 680px;
+    margin-bottom: 17px;
+
+    color: #FFFFFF;
+}
+
+.slide-content h1 span {
+    color: #FFC928;
+}
+
+.slide-content p {
+    max-width: 570px;
+    font-size: 19px;
+    margin-bottom: 25px;
+    color: #FFFFFF;
+}
+
+.slide-content p strong {
+    color: #FFC928;
+}
+
+/* ORDER BUTTONS */
+
+.slide-content .btn {
+    display: inline-block;
+
+    background: #FFC928;
+    color: #171717;
+
+    padding: 13px 25px;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    box-shadow: none;
+    transition: 0.3s;
+}
+
+.slide-content .btn:hover {
+    background: #C62828;
+    color: #FFFFFF;
+}
+
+/* LEFT AND RIGHT BUTTONS */
+
+.slider-arrow {
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 43px;
+    height: 43px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #FFFFFF;
+    color: #171717;
+
+    font-size: 20px;
+
+    cursor: pointer;
+    z-index: 10;
+
+    box-shadow: none;
+}
+
+.slider-arrow:hover {
+    background: #FFC928;
+}
+
+.slider-arrow.prev {
+    left: 22px;
+}
+
+.slider-arrow.next {
+    right: 22px;
+}
+
+/* SLIDER DOTS */
+
+.slider-dots {
+    position: absolute;
+
+    bottom: 22px;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    z-index: 10;
+}
+
+.slider-dots .dot {
+    width: 13px;
+    height: 13px;
+
+    border: 2px solid #FFFFFF;
+    border-radius: 50%;
+
+    background: transparent;
+
+    cursor: pointer;
+    padding: 0;
+
+    box-shadow: none;
+}
+
+.slider-dots .dot.active {
+    background: #FFC928;
+    border-color: #FFC928;
+}
+
+/* REMOVE BLACK SHADOW FROM SLIDER */
+
+.food-slider,
+.food-slider .slide,
+.food-slider .slide-content,
+.food-slider .btn,
+.food-slider button {
+    box-shadow: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .food-slider {
+        height: 440px;
+    }
+
+    .slide-content h1 {
+        font-size: 36px;
+    }
+
+    .slide-content p {
+        font-size: 16px;
+        max-width: 85%;
+    }
+
+    .slider-arrow {
+        width: 34px;
+        height: 34px;
+        font-size: 16px;
+    }
+
+    .slider-arrow.prev {
+        left: 8px;
+    }
+
+    .slider-arrow.next {
+        right: 8px;
+    }
+
+}
+
+
+
+@keyframes fade {
+
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+
+
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 40px auto
+}
+
+.section-title {
+    text-align: center;
+    color: var(--red);
+    font-size: 32px;
+    margin-bottom: 22px
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 3px 12px #00000010
+}
+
+.card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block
+}
+
+.card-body {
+    padding: 15px
+}
+
+.card h3 {
+    margin-bottom: 5px
+}
+
+.price {
+    color: var(--red);
+    font-weight: bold;
+    font-size: 19px;
+    margin: 7px 0
+}
+
+.card .btn {
+    margin-top: 8px
+}
+
+.page-banner {
+    background: var(--red);
+    color: #fff;
+    text-align: center;
+    padding: 45px 15px
+}
+
+.page-banner h1 {
+    font-size: 38px
+}
+
+.info-box {
+    background: #fff7d9;
+    border-left: 5px solid var(--yellow);
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px 0
+}
+
+form {
+    display: grid;
+    gap: 12px;
+    max-width: 650px
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font: inherit
+}
+
+textarea {
+    min-height: 120px
+}
+
+label {
+    font-weight: bold
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.map {
+    width: 100%;
+    height: 330px;
+    border: 0;
+    border-radius: 8px
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #ddd;
+    padding: 14px 0
+}
+
+.cart-item button {
+    background: var(--red);
+    color: #fff;
+    border: 0;
+    border-radius: 4px;
+    padding: 7px 10px;
+    cursor: pointer
+}
+
+.total {
+    font-size: 23px;
+    font-weight: bold;
+    text-align: right;
+    margin: 20px 0
+}
+
+
+/* ==================================
+   AL HAFEEZ RESTAURANT FOOTER
+================================== */
+
+.main-footer {
+    background: #f1f2f5;
+    color: #171717;
+    padding: 55px 32px 0;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+}
+
+/* Footer Main Container */
+
+.footer-container {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1.2fr 1.2fr 1.5fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+/* Logo */
+
+.footer-brand h2 {
+    font-size: 32px;
+    font-weight: 900;
+    color: #C62828;
+    margin-bottom: 22px;
+}
+
+.footer-brand h2 span {
+    color: #171717;
+}
+
+/* Social Media Icons */
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #171717;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #171717;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #C62828;
+    color: #FFFFFF;
+    border-color: #C62828;
+    transform: translateY(-4px);
+}
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.footer-links a {
+    color: #171717;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #C62828;
+    padding-left: 5px;
+}
+
+/* Contact Section */
+
+.footer-contact h3 {
+    font-size: 20px;
+    margin-bottom: 17px;
+    color: #C62828;
+}
+
+.footer-contact p {
+    font-size: 15px;
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+.footer-contact a {
+    color: #171717;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact a:hover {
+    color: #C62828;
+}
+
+/* Bottom Copyright */
+
+.footer-bottom {
+    border-top: 1px solid #C62828;
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.footer-bottom span {
+    color: #C62828;
+}
+
+/* Responsive Footer */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .main-footer {
+        padding: 35px 20px 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

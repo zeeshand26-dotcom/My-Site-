@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Order Online | AL Hafeez
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="top-animation">
+   <span>
+    CRUNCHY &amp; SPICY FOODS &mdash; GET DEALS UP TO 30% DISCOUNT! &nbsp; &bull; &nbsp; ORDER NOW AT AL HAFEEZ RESTAURANT
+   </span>
+  </div>
+  <header>
+   <a class="logo" href="index.html">
+   <img src="bria-rmbg3-cutout.png" height="150px">
+   </a>
+   <nav>
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="order.html">
+     Order
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+     <a href="checkout.html">
+        Checkout
+     </a>
+   </nav>
+   <div class="header-tools">
+    <form action="order.html" class="search-box">
+     <input name="q" placeholder="Search food"/>
+     <button type="submit">
+      Search
+     </button>
+    </form>
+    <a class="cart-link" href="cart.html">
+     🛒 Cart (
+     <span class="cart-count">
+      0
+     </span>
+     )
+    </a>
+   </div>
+  </header>
+  <section class="page-banner">
+   <h1>
+    Order Your Favourite Food
+   </h1>
+   <p>
+    Choose your food and add it to your cart.
+   </p>
+  </section>
+  <main class="container">
+   <div style="max-width:500px;margin:0 auto 25px">
+    <input id="menu-search" oninput="searchMenu()" placeholder="Search menu items..."/>
+   </div>
+   <div class="grid">
+    <article class="card food-card">
+     <img alt="Zinger Burger" src="images.jpg"/>
+     <div class="card-body">
+      <h3>
+       Zinger Burger
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 650
+      </p>
+      <button class="btn" onclick="addToCart('Zinger Burger',650)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Chicken Burger" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Chicken Burger
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 550
+      </p>
+      <button class="btn" onclick="addToCart('Chicken Burger',550)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Beef Burger" src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Beef Burger
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 750
+      </p>
+      <button class="btn" onclick="addToCart('Beef Burger',750)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Chicken Shawarma" src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Chicken Shawarma
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 400
+      </p>
+      <button class="btn" onclick="addToCart('Chicken Shawarma',400)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Chicken Pizza" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Chicken Pizza
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 1200
+      </p>
+      <button class="btn" onclick="addToCart('Chicken Pizza',1200)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="French Fries" src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       French Fries
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 300
+      </p>
+      <button class="btn" onclick="addToCart('French Fries',300)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Chicken Wings" src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Chicken Wings
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 650
+      </p>
+      <button class="btn" onclick="addToCart('Chicken Wings',650)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Club Sandwich" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Club Sandwich
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 600
+      </p>
+      <button class="btn" onclick="addToCart('Club Sandwich',600)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Cold Drink" src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Cold Drink
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 150
+      </p>
+      <button class="btn" onclick="addToCart('Cold Drink',150)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Loaded Fries" src="https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Loaded Fries
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 550
+      </p>
+      <button class="btn" onclick="addToCart('Loaded Fries',550)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Crispy Chicken" src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Crispy Chicken
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 850
+      </p>
+      <button class="btn" onclick="addToCart('Crispy Chicken',850)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+    <article class="card food-card">
+     <img alt="Family Deal" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+     <div class="card-body">
+      <h3>
+       Family Deal
+      </h3>
+      <p>
+       Fresh and delicious, prepared when you order.
+      </p>
+      <p class="price">
+       Rs. 2499
+      </p>
+      <button class="btn" onclick="addToCart('Family Deal',2499)">
+       Add to Cart
+      </button>
+     </div>
+    </article>
+   </div>
+  </main>
+  <footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- LOGO AND SOCIAL MEDIA -->
+        <div class="footer-brand">
+            <h2>AL <span>HAFEEZ</span></h2>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">f</a>
+
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">◎</a>
+
+                <a href="https://x.com/?lang=en" target="_blank" aria-label="X">𝕏</a>
+            </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Order Online</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+        <!-- CUSTOMER INFORMATION -->
+        <div class="footer-links">
+            <a href="checkout.html">Checkout</a>
+            <a href="order.html">Our Menu</a>
+            <a href="about.html">Our Restaurant</a>
+            <a href="contact.html">Customer Support</a>
+            <a href="contact.html">Send Feedback</a>
+        </div>
+
+        <!-- CONTACT INFORMATION -->
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+
+            <p>
+                <strong>Email:</strong><br>
+                <a href="shahzeeshan057@gmail.com">
+                    alhafeezrestaurant@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Opening Days:</strong><br>
+                Monday to Sunday
+            </p>
+
+            <p>
+                <strong>Opening Hours:</strong><br>
+                7:00 PM - 4:00 AM
+            </p>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT SECTION -->
+    <div class="footer-bottom">
+
+        <p>
+            2026 AL Hafeez Restaurant. All rights reserved.
+        </p>
+
+        <p>
+            <span>Powered by</span> AL Hafeez Restaurant
+        </p>
+
+    </div>
+
+</footer>
+
+  <script src="script.js">
+  </script>
+ </body>
+</html>
+

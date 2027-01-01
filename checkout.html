@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Checkout | AL Hafeez
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="top-animation">
+   <span>
+    CRUNCHY &amp; SPICY FOODS &mdash; GET DEALS UP TO 30% DISCOUNT! &nbsp; &bull; &nbsp; ORDER NOW AT AL HAFEEZ RESTAURANT
+   </span>
+  </div>
+  <header>
+   <a class="logo" href="index.html">
+    <img src="bria-rmbg3-cutout.png" height="150px">
+   </a>
+   <nav>
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="order.html">
+     Order
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+     </a>
+     <a href="cart.html">
+        Cart 
+   </nav>
+   <div class="header-tools">
+    <form action="order.html" class="search-box">
+     <input name="q" placeholder="Search food"/>
+     <button type="submit">
+      Search
+     </button>
+    </form>
+    <a class="cart-link" href="cart.html">
+     🛒 Cart (
+     <span class="cart-count">
+      0
+     </span>
+     )
+    </a>
+   </div>
+  </header>
+  <section class="page-banner">
+   <h1>
+    Checkout
+   </h1>
+   <p>
+    Enter your details to place your order.
+   </p>
+  </section>
+  <main class="container">
+   <h2 class="section-title">
+    Your Order
+   </h2>
+   <div id="cart-items">
+   </div>
+   <div class="total">
+    Total:
+    <span id="cart-total">
+     Rs. 0
+    </span>
+   </div>
+   <form action="https://api.web3forms.com/submit" id="checkout-form" method="POST">
+    <input name="access_key" type="hidden" value="dee6c163-5d14-478e-869c-7a1f83e36f9c"/>
+    <input name="subject" type="hidden" value="New Food Order - AL Hafeez Restaurant"/>
+    <input name="from_name" type="hidden" value="AL Hafeez Website"/>
+    <input id="order-details" name="order_details" type="hidden"/>
+    <input id="order-total" name="order_total" type="hidden"/>
+    <div class="form-row">
+     <div>
+      <label>
+       Your Name
+      </label>
+      <input name="name" placeholder="Full name" required="" type="text"/>
+     </div>
+     <div>
+      <label>
+       Phone Number
+      </label>
+      <input name="phone" placeholder="03XXXXXXXXX" required="" type="tel"/>
+     </div>
+    </div>
+    <label>
+     Email Address
+    </label>
+    <input name="email" placeholder="you@example.com" required="" type="email"/>
+    <label>
+     Delivery Address
+    </label>
+    <textarea name="address" placeholder="House number, street, area and city" required=""></textarea>
+    <label>
+     Order Notes (optional)
+    </label>
+    <textarea name="message" placeholder="Any special instructions?"></textarea>
+    <button class="btn" type="submit">
+     Place Order
+    </button>
+   </form>
+  
+  </main>
+ <footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- LOGO AND SOCIAL MEDIA -->
+        <div class="footer-brand">
+            <h2>AL <span>HAFEEZ</span></h2>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">f</a>
+
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">◎</a>
+
+                <a href="https://x.com/?lang=en" target="_blank" aria-label="X">𝕏</a>
+            </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Order Online</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+        <!-- CUSTOMER INFORMATION -->
+        <div class="footer-links">
+            <a href="checkout.html">Checkout</a>
+            <a href="order.html">Our Menu</a>
+            <a href="about.html">Our Restaurant</a>
+            <a href="contact.html">Customer Support</a>
+            <a href="contact.html">Send Feedback</a>
+        </div>
+
+        <!-- CONTACT INFORMATION -->
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+
+            <p>
+                <strong>Email:</strong><br>
+                <a href="shahzeeshan057@gmail.com">
+                    alhafeezrestaurant@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Opening Days:</strong><br>
+                Monday to Sunday
+            </p>
+
+            <p>
+                <strong>Opening Hours:</strong><br>
+                7:00 PM - 4:00 AM
+            </p>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT SECTION -->
+    <div class="footer-bottom">
+
+        <p>
+            2026 AL Hafeez Restaurant. All rights reserved.
+        </p>
+
+        <p>
+            <span>Powered by</span> AL Hafeez Restaurant
+        </p>
+
+    </div>
+
+</footer>
+
+  <script src="script.js">
+  </script>
+ </body>
+</html>
+ 
